@@ -11,7 +11,7 @@ def firstOccurence(arr,k):
     
     start, end = 0, len(arr)
 
-    res=0
+    res=0 ## to store result 
 
     while start <= end:
 
